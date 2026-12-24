@@ -1,0 +1,14 @@
+# Koordinatlar map çerçevesindedir: [x (m), y (m), yaw (rad)]
+# Harita, robotun başladığı yerde SLAM ile çıkarıldığı için
+# robotun Gazebo'daki doğuş noktası haritada (0, 0) noktasıdır.
+gezgin:
+  ros__parameters:
+    use_sim_time: true
+    baslangic: [0.0, 0.0, 0.0]
+    zaman_asimi: 180.0        # bir noktaya en fazla bu kadar saniye harcanır
+    noktalar: [nokta_1, nokta_2, nokta_3, nokta_4, nokta_5]   # gidiş sırası
+    nokta_1: [1.45, -1.20, 0.0]
+    nokta_2: [2.55, -0.05, 1.57]
+    nokta_3: [3.80, 1.00, 1.57]
+    nokta_4: [2.55, 2.20, 3.14]
+    nokta_5: [1.45, 1.05, 3.14]
