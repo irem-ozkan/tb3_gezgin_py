@@ -6,7 +6,7 @@ Bu projede ROS2 ve Nav2 kullanılarak TurtleBot3 robotunun haritadaki beş ayrı
 
 ## 2. Kullanılan Teknolojiler
 
-- Ubuntu
+- Ubuntu 22.04
 - ROS2 Humble
 - Python
 - Gazebo
@@ -123,9 +123,9 @@ ros2 launch tb3_gezgin_py gezgin.launch.py
 
 **Şekil 4.** Robotun kaydedilen harita üzerinde birinci noktaya gitmesi. Numaralı yeşil daireler parametre dosyasından okunan beş noktayı göstermektedir.
 
-![Dördüncü noktaya gidiş](ekran_goruntuleri/05_dorduncu_nokta.png)
+![Beşinci noktaya gidiş](ekran_goruntuleri/05_besinci_nokta.png)
 
-**Şekil 5.** Robotun üçüncü noktadan dördüncü noktaya gitmesi. Turuncu çizgi Nav2 tarafından planlanan yolu, kırmızı noktalar lazer taramasını göstermektedir.
+**Şekil 5.** Robotun dördüncü noktadan beşinci noktaya gitmesi. Turuncu çizgi Nav2 tarafından planlanan yolu, kırmızı noktalar lazer taramasını göstermektedir.
 
 ![Görevin tamamlanması](ekran_goruntuleri/06_gorev_tamamlandi.png)
 
@@ -144,7 +144,7 @@ ros2 run tb3_gezgin_py gezgin --ros-args --params-file src/tb3_gezgin_py/config/
 
 ![Terminal çıktısı](ekran_goruntuleri/07_terminal_ciktisi.png)
 
-**Şekil 7.** Beş noktanın varış sonuçlarının terminalde gösterilmesi. Robotun beş noktanın tamamına ulaştığı görülmektedir.
+**Şekil 7.** `gezgin` düğümünün günlük kaydındaki varış sonuçlarının terminalde gösterilmesi. Robotun beş noktanın tamamına ulaştığı görülmektedir.
 
 ## 10. Sonuç
 
